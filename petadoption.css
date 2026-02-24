@@ -1,0 +1,37 @@
+#adopt1{
+  color:rgb(250, 126, 25)
+}
+#myid{
+  color:rgba(165, 14, 14, 0.938);
+  display:inline;
+}
+#Did1{
+  height:1100px;
+  width:400px;
+  border:2px solid black;
+  border-radius:20px;
+  padding:10px;
+  font-size: 1.4rem;
+}
+#Did2{
+  height:1100px;
+  width:400px;
+  border:2px solid black;
+  border-radius:20px;
+  padding:10px;
+  font-size:1.4rem;
+}
+img{
+  height:400px;
+  width:400px;
+  border-radius: 20px;
+}
+#my{
+  display:flex;
+  justify-content: space-evenly;
+}
+@media(max-width:375px){
+  #Did1,#Did2{
+    flex-wrap: wrap;
+  }
+}
